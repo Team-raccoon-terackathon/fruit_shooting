@@ -1,0 +1,31 @@
+{
+  "name": "fruit_shooting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Team-raccoon-terackathon/fruit_shooting.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Team-raccoon-terackathon/fruit_shooting/issues"
+  },
+  "homepage": "https://github.com/Team-raccoon-terackathon/fruit_shooting#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "phaser": "^4.1.0",
+    "vite": "^8.0.11",
+    "vitest": "^4.1.5"
+  }
+}
